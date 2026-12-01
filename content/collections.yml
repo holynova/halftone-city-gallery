@@ -1,0 +1,5 @@
+collections:
+  - id: "works"
+    title: "全部作品"
+    description: "以复古套色网点观察建筑、泳池与街道形状。"
+    order: 0

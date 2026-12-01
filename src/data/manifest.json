@@ -1,0 +1,1370 @@
+{
+  "version": 1,
+  "generatedBy": "image-gallery-template",
+  "processingSignature": "{\"pipeline\":1,\"widths\":{\"thumb\":[480,768],\"detail\":[960,1440,1920,2560]},\"quality\":{\"avif\":55,\"webp\":78,\"jpeg\":84}}",
+  "collections": [
+    "works"
+  ],
+  "images": [
+    {
+      "id": "image-天台楼梯",
+      "slug": "天台楼梯",
+      "source": "天台楼梯.png",
+      "sourceHash": "8c773ea6d653b7e9f0312a467072e5d5a095bb2c148cf53ddff77bc22e46748d",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：天台楼梯",
+      "caption": "天台楼梯",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAwQAAgX/xAAXAQEBAQEAAAAAAAAAAAAAAAACAwEE/9oADAMBAAIQAxAAAAFxUea1RS00DFxJN1sahbirafMehqZ//8QAHRAAAgMBAAMBAAAAAAAAAAAAAQIAAxESEyEiQv/aAAgBAQABBQK2zIl80iAnXGm2oSstMXuw5Pz9WSqsJLtJBaplYMA/tkGvjAV5K37ZlE4XfGrOqKs//8QAGhEBAAIDAQAAAAAAAAAAAAAAABESAQIDIf/aAAgBAwEBPwH101sshOEv/8QAHREAAgIBBQAAAAAAAAAAAAAAAAIBEhEhIjFBUf/aAAgBAgEBPwGKxoJtyIno1uCs9jSf/8QAIhAAAgEEAgEFAAAAAAAAAAAAAAERAhASISIxQVFhcZGh/9oACAEBAAY/AnvZDn5t2PRNJitkZKbZPohcKf1nuNLw7SvoQ3bKp40mqNetujkpNI//xAAgEAACAgMAAgMBAAAAAAAAAAABEQAhMUFRYXGBkaGx/9oACAEBAAE/IQCAqOHAk0vaBS2D5/kS2z2HeBOmJyB5ByotrkCFIcQgMRJ1dZgDPIQwt9Qh0xolk+XuNwiPp6lQRuOBWXKoiuzRJvZgOszNw82P2AwvCE+aHTAAChP/2gAMAwEAAgADAAAAEKPpai3/AP/EABgRAQEBAQEAAAAAAAAAAAAAAAEAESFR/9oACAEDAQE/EDVnO4l4IKaQBuXfb//EABkRAQEBAQEBAAAAAAAAAAAAAAERADFRYf/aAAgBAgEBPxBgJtxH9aJenXfGHSuZJDu//8QAIRABAAICAwACAwEAAAAAAAAAAQARIVExQWFxgZGx0fD/2gAIAQEAAT8QcI5howh9xr9k5ZyirD6o/TsW3Lj1NrPmp0weT+yJALyT8h6fY0VR7tt77YrWst5rcKFCBQWb0f2CNtyOfRZR2ucs60anvqDZjvqOUIvAXT3c7Yo2z8nZ5HyBQYw/NRbgbSnZxMEacLk/2oXMrBwvhuYkpFrPtt8liTnYlQDTBbRLkKwCUHhdEEITYCz/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/天台楼梯/thumb-480.avif",
+              "format": "avif",
+              "bytes": 101801
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/天台楼梯/thumb-768.avif",
+              "format": "avif",
+              "bytes": 214123
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/天台楼梯/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 344110
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/天台楼梯/thumb-480.webp",
+              "format": "webp",
+              "bytes": 161796
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/天台楼梯/thumb-768.webp",
+              "format": "webp",
+              "bytes": 390502
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/天台楼梯/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 651362
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/天台楼梯/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 148746
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/天台楼梯/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 369333
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/天台楼梯/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 643834
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/天台楼梯/detail-960.avif",
+              "format": "avif",
+              "bytes": 287845
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/天台楼梯/detail-1086.avif",
+              "format": "avif",
+              "bytes": 344110
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/天台楼梯/detail-960.webp",
+              "format": "webp",
+              "bytes": 544926
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/天台楼梯/detail-1086.webp",
+              "format": "webp",
+              "bytes": 651362
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/天台楼梯/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 525736
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/天台楼梯/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 643834
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-泳池跳台",
+      "slug": "泳池跳台",
+      "source": "泳池跳台.png",
+      "sourceHash": "66b63932e583b78cbc82e80c18e17bdad368a07649cc4adbc29f71c7c6508a46",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：泳池跳台",
+      "caption": "泳池跳台",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGQABAQADAQAAAAAAAAAAAAAAAgEAAwQF/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAIDBP/aAAwDAQACEAMQAAABRzZLXrYoVktIoNLK90bP517atv/EACAQAAIBAwQDAAAAAAAAAAAAAAECAAMREhMhIjIxM0P/2gAIAQEAAQUCLHLMzIwFsjuz8DdovYe2pu3GLa4ANWp3i9vo5cNdoPIRQ7ICdNYKa3//xAAcEQEAAQUBAQAAAAAAAAAAAAABAAIREiFBIjH/2gAIAQMBAT8Baw1aGTyby8wHrNNV2DQfCf/EABgRAAMBAQAAAAAAAAAAAAAAAAAQIQER/9oACAECAQE/AeEWqn//xAAiEAACAQMCBwAAAAAAAAAAAAAAARESITECMhBBUXGBkaH/2gAIAQEABj8Cd2ZZlimR9yFT6NxlnkmrSbxQ+ZDxN+KLdYIq+G5iJgujBg//xAAjEAACAQMEAgMBAAAAAAAAAAAAAREhQWExUXGhgZGxwfDx/9oACAEBAAE/Ic0tz+sbfuK8LW4sLhyTh5Y0E9y4oSSVJa1ZLxoEXyI4PCZqQ8lA4XB5EJaRZCwjsIUyubIdyEN73jtztutyEqoJt2H7Mgvsf//aAAwDAQACAAMAAAAQ4Bt7fy//xAAdEQACAgEFAAAAAAAAAAAAAAAAARExIVFhgaHB/9oACAEDAQE/EHqSTGsiuBT9C70C0RsZUP/EABkRAQEBAQEBAAAAAAAAAAAAAAERADFBIf/aAAgBAgEBPxAvrkHuZPuR4awhmu7/xAAiEAEAAgIBBAIDAAAAAAAAAAABABEhMXFBUWHRgbGh8PH/2gAIAQEAAT8QPhgfX3n9PB2kvhw1LJ2S8xgBbQDqvU1KTNP5N3HeN29UepgbG8yhpVo4YM5+YkpWF31/EQlLvnTJYBhVuWIVQrkHH3C1TswAHE0L3gnB73Mzgsxere3wRnUoCgK8GIrt8U+odUhq1u4hqFU24vcz0PKfpXuCQzETL3P/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/泳池跳台/thumb-480.avif",
+              "format": "avif",
+              "bytes": 106383
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/泳池跳台/thumb-768.avif",
+              "format": "avif",
+              "bytes": 226500
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/泳池跳台/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 373035
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/泳池跳台/thumb-480.webp",
+              "format": "webp",
+              "bytes": 176230
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/泳池跳台/thumb-768.webp",
+              "format": "webp",
+              "bytes": 429212
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/泳池跳台/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 732284
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/泳池跳台/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 157750
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/泳池跳台/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 392920
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/泳池跳台/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 692714
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/泳池跳台/detail-960.avif",
+              "format": "avif",
+              "bytes": 309046
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/泳池跳台/detail-1086.avif",
+              "format": "avif",
+              "bytes": 373035
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/泳池跳台/detail-960.webp",
+              "format": "webp",
+              "bytes": 609896
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/泳池跳台/detail-1086.webp",
+              "format": "webp",
+              "bytes": 732284
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/泳池跳台/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 566065
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/泳池跳台/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 692714
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-海边水塔",
+      "slug": "海边水塔",
+      "source": "海边水塔.png",
+      "sourceHash": "29422dec0dd0b7829b6be63e999394b9abd3c9d6e041c612a8ecb333f7fa7659",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：海边水塔",
+      "caption": "海边水塔",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAgMEAQAF/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgMB/9oADAMBAAIQAxAAAAFnAOl3DpWKemkmMncUI+tMVGVmOf8A/8QAGxAAAwEAAwEAAAAAAAAAAAAAAQIRAAMSIjL/2gAIAQEAAQUCJNp3rAntyGa71AazD0rEY8xhjO260lREzkgjMPKfUzcSboIEW//EABsRAAICAwEAAAAAAAAAAAAAAAACAQMRITES/9oACAEDAQE/AakidsWIvVEfHR7MxolIPEn/xAAaEQADAAMBAAAAAAAAAAAAAAAAAQIDETES/9oACAECAQE/AbprhFPjKnZOPQrPaP/EABsQAQEAAwEBAQAAAAAAAAAAAAEAEBEyITES/9oACAEBAAY/An1um6Y9ZuW5Yt5GZwT+jXs/JzvWPl//xAAeEAACAgIDAQEAAAAAAAAAAAAAARExIVFBYXGBsf/aAAgBAQABPyHv1s2I+lLPpnlmyRlbEzpkic36IVwHNMzeSktH5JIJXIyOqwYt/RJL4gSSJseZ9iAbsWULLdYSVEYycXY0eGiZCL6cEuatbFla4bP/2gAMAwEAAgADAAAAEIuAYlt//8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERITH/2gAIAQMBAT8QptwWVpCdrgRIvLMFCU//xAAYEQEBAQEBAAAAAAAAAAAAAAABABExIf/aAAgBAgEBPxAgK9nH5206znZj/8QAIRABAAICAQQDAQAAAAAAAAAAAQARITFBUWFxgZGx0fH/2gAIAQEAAT8Q72PLrKz1lllkIDlUSiaWy3WHqFQre5VjmQqGJT6gsQbvDIsRYUh4l4S3AdbYxWa72YeIcukMjo5iOB+TJPEH7QODQBWOP5MSDUVdjiWeSl+bhgu2Jou5mwWObwB8RhhYadszFEwFPDn9gSBHYw1S5tvowrLdlrOJXoQF249z/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/海边水塔/thumb-480.avif",
+              "format": "avif",
+              "bytes": 119954
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/海边水塔/thumb-768.avif",
+              "format": "avif",
+              "bytes": 243991
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海边水塔/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 391187
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/海边水塔/thumb-480.webp",
+              "format": "webp",
+              "bytes": 177806
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/海边水塔/thumb-768.webp",
+              "format": "webp",
+              "bytes": 438198
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海边水塔/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 757524
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/海边水塔/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 162549
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/海边水塔/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 402605
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海边水塔/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 708701
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/海边水塔/detail-960.avif",
+              "format": "avif",
+              "bytes": 333368
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海边水塔/detail-1086.avif",
+              "format": "avif",
+              "bytes": 391187
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/海边水塔/detail-960.webp",
+              "format": "webp",
+              "bytes": 628202
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海边水塔/detail-1086.webp",
+              "format": "webp",
+              "bytes": 757524
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/海边水塔/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 582909
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/海边水塔/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 708701
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-温室山墙",
+      "slug": "温室山墙",
+      "source": "温室山墙.png",
+      "sourceHash": "4d331c6efa0252f73e5da279b50677a292f9b12a0f95e1bc0f1ea35c449b36a9",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：温室山墙",
+      "caption": "温室山墙",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAwABBAUC/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAQBA//aAAwDAQACEAMQAAAB21AnoewYzEwdJouZdSuhWOamz0f/xAAdEAACAgIDAQAAAAAAAAAAAAABAgAhAxESEzEQ/9oACAEBAAEFAib3NwGzHalaD1zfITyY2O2Ftx+Yvcm+TQC8YtsSFupJ1JFxIG//xAAXEQEBAQEAAAAAAAAAAAAAAAABABEx/9oACAEDAQE/AeXZVhSyy//EABYRAQEBAAAAAAAAAAAAAAAAAAEQAP/aAAgBAgEBPwGGS//EABwQAAIBBQEAAAAAAAAAAAAAAAABMQIQESAhUf/aAAgBAQAGPwLXGiTH5dFVn0SWBxaCCBcP/8QAHRABAAMBAQEAAwAAAAAAAAAAAQARITFRQWFxwf/aAAgBAQABPyFLaxQLbLesSmswsBQ+w0pKqcItm6LY4jEhVfeiBJ0yXcWF5G6KDWQyl/P7HVteYzC4e7NFSBrKTtWeys2m19iFd/uWVfJ7C59nrGA5/M//2gAMAwEAAgADAAAAEK9ZlJ3/AP/EABgRAQEBAQEAAAAAAAAAAAAAAAEAETEh/9oACAEDAQE/EFBCDyYdZwye45v/xAAXEQEBAQEAAAAAAAAAAAAAAAABACER/9oACAECAQE/EDW0YBAx3JW//8QAIhABAAICAgIBBQAAAAAAAAAAAQARITFBYVGB0aHB4fDx/9oACAEBAAE/EOyTyzXTF2wU83bOyRzGLUC3LCKVKat/EvGeGSv31KKmrJZ28Lsy4PE2wwrMOXMbpdAhvKRijYjlzHubnZtVgVDCDTljpwXSU1hBO2Q+wjQwFhjX17gaijIXvRFAImUeR+0E77aHj+EuXLeXzGhsAot8w6mSD3e5SCdMvmf/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/温室山墙/thumb-480.avif",
+              "format": "avif",
+              "bytes": 107938
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/温室山墙/thumb-768.avif",
+              "format": "avif",
+              "bytes": 224564
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/温室山墙/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 360422
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/温室山墙/thumb-480.webp",
+              "format": "webp",
+              "bytes": 173522
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/温室山墙/thumb-768.webp",
+              "format": "webp",
+              "bytes": 423224
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/温室山墙/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 717238
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/温室山墙/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 158745
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/温室山墙/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 386947
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/温室山墙/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 679717
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/温室山墙/detail-960.avif",
+              "format": "avif",
+              "bytes": 305875
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/温室山墙/detail-1086.avif",
+              "format": "avif",
+              "bytes": 360422
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/温室山墙/detail-960.webp",
+              "format": "webp",
+              "bytes": 599612
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/温室山墙/detail-1086.webp",
+              "format": "webp",
+              "bytes": 717238
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/温室山墙/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 559371
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/温室山墙/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 679717
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-站台雨棚",
+      "slug": "站台雨棚",
+      "source": "站台雨棚.png",
+      "sourceHash": "e605f9f75ffc91605684425ab2c876c2acf38118af9e0169bb624193b103de79",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：站台雨棚",
+      "caption": "站台雨棚",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAQMEAgX/xAAZAQACAwEAAAAAAAAAAAAAAAADBAABAgX/2gAMAwEAAhADEAAAAbEFgZMcFxOelGF+n1ZM15XhT2MEvmPpOSf/xAAeEAACAgIDAQEAAAAAAAAAAAABAgMRABITIjEhQv/aAAgBAQABBQLQ29q2xwMbSXtMPmD0ntHLkgtP0wVnPXIpqxlsi+YNnuRSanRduJDnElrEl//EABwRAAEEAwEAAAAAAAAAAAAAAAEAAgMhEBESIv/aAAgBAwEBPwGRnmsyx7sIPIXS/8QAGxEAAgIDAQAAAAAAAAAAAAAAAQIAEQMQIRL/2gAIAQIBAT8BRmGSm0abhmNih8tOQ0eT/8QAHhAAAgEEAwEAAAAAAAAAAAAAAAExAhARIRJBUXH/2gAIAQEABj8Clksli2x01GbIf041GhHmyNGHByRHdvDDggggg//EAB8QAAIDAQACAwEAAAAAAAAAAAERACFRMUFhcYGh8f/aAAgBAQABPyGwT32VgV8z+tPdrYszTKMYGIimqn7o750CA5jwcnBcsQAhgViF3Tb7gGpTWzTbyKbLHIIW8kMAglhlKr+uQwu8zt1s8h4qv7MEBeWmf//aAAwDAQACAAMAAAAQgfO6/J//xAAYEQEBAQEBAAAAAAAAAAAAAAABABEhcf/aAAgBAwEBPxAR4hdu5jeSuslhL//EABsRAQACAgMAAAAAAAAAAAAAAAEAESExQVGR/9oACAECAQE/EBy4fJRUAck7FaY2hC2p/8QAJBABAAIBAwMEAwAAAAAAAAAAAQARITFBYVFxgZGh0fCxwfH/2gAIAQEAAT8QtdrTlnsR0QQJS+Z/Vzgw39ZswJ26zoyt91Pabwyq6xPZfzCAump3Z6wGeXENHAgCEjLQe8rNaCJZkwnINDk5XKly/R91CaZcJOstSBbe28txYZzj4mYPgFv4h/qIG7pXU2riJbi7q5iCj7llfYYftc6Ctq79z//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/站台雨棚/thumb-480.avif",
+              "format": "avif",
+              "bytes": 103248
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/站台雨棚/thumb-768.avif",
+              "format": "avif",
+              "bytes": 224316
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/站台雨棚/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 364327
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/站台雨棚/thumb-480.webp",
+              "format": "webp",
+              "bytes": 160118
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/站台雨棚/thumb-768.webp",
+              "format": "webp",
+              "bytes": 393986
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/站台雨棚/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 669554
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/站台雨棚/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 147900
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/站台雨棚/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 372401
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/站台雨棚/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 650273
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/站台雨棚/detail-960.avif",
+              "format": "avif",
+              "bytes": 304801
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/站台雨棚/detail-1086.avif",
+              "format": "avif",
+              "bytes": 364327
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/站台雨棚/detail-960.webp",
+              "format": "webp",
+              "bytes": 557986
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/站台雨棚/detail-1086.webp",
+              "format": "webp",
+              "bytes": 669554
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/站台雨棚/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 535742
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/站台雨棚/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 650273
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-螺旋车道",
+      "slug": "螺旋车道",
+      "source": "螺旋车道.png",
+      "sourceHash": "ca34888a8e6f49e9e82789361a1f323f36cb338e9d6d3b556a7a89e55f69c9fd",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：螺旋车道",
+      "caption": "螺旋车道",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAABAMBAAL/xAAYAQADAQEAAAAAAAAAAAAAAAABAgQAA//aAAwDAQACEAMQAAABd4wMfVUx5St8QEFnC1lvd0FBuvx3/8QAHBAAAgMBAQEBAAAAAAAAAAAAAQIAAxESEyEi/9oACAEBAAEFAvsLZCzT0+2NGtyDbCgbq0lrFp2YiQWDbHCu1pMrBdlVu7aj6cifgRXXeRDWpgpr0UV9f//EABwRAAICAgMAAAAAAAAAAAAAAAABAhIRITFBUv/aAAgBAwEBPwHLeolfTHl8aRWPZuRSJ//EABoRAAICAwAAAAAAAAAAAAAAAAABAgMRICH/2gAIAQIBAT8BjW31ijgWn//EACAQAAIBAwQDAAAAAAAAAAAAAAABEAIRMSEiMnFRYbH/2gAIAQEABj8CMmbC3NjNsLsa9mpkVkVeYsLsZilQo1+nE4n/xAAfEAEAAgICAgMAAAAAAAAAAAABABExQSFRcYFhkeH/2gAIAQEAAT8hyeWY1l6uVtHmAzSzcoQNVlgYPbFVu+L5iOPSE7WEQW55CoUthEyrbM2+ppYq5vdUiaWxbgGKnxEzpcDRleo3vGXuYY/afqGAKbds/9oADAMBAAIAAwAAABDJAIim7//EABwRAAMAAQUAAAAAAAAAAAAAAAABETEhUXGx0f/aAAgBAwEBPxBuQvQ03OMDLnoI60xt2YiGaz//xAAYEQEAAwEAAAAAAAAAAAAAAAABABEhEP/aAAgBAgEBPxDZcgCgl6JTAwHn/8QAIBABAQACAgICAwAAAAAAAAAAAREAITFRQXFhkYGx8P/aAAgBAQABPxB9rfLgv0EseqrTADqlpvk61iSTy/HxiklrfO4zvCrhroyzQFIXyZYqMA77wRIWRwaKDSg7fwYs9pWTyYaDuA1PeaRQ6aMuForjjDUoJwuqecEzZod7eHDLVQQrlX551XDYKE+3eVXNF23lWovGj95E/l95BQhTuvvP/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/螺旋车道/thumb-480.avif",
+              "format": "avif",
+              "bytes": 108189
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/螺旋车道/thumb-768.avif",
+              "format": "avif",
+              "bytes": 232153
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/螺旋车道/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 374919
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/螺旋车道/thumb-480.webp",
+              "format": "webp",
+              "bytes": 160562
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/螺旋车道/thumb-768.webp",
+              "format": "webp",
+              "bytes": 408314
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/螺旋车道/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 705646
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/螺旋车道/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 148633
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/螺旋车道/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 380906
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/螺旋车道/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 676148
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/螺旋车道/detail-960.avif",
+              "format": "avif",
+              "bytes": 314528
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/螺旋车道/detail-1086.avif",
+              "format": "avif",
+              "bytes": 374919
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/螺旋车道/detail-960.webp",
+              "format": "webp",
+              "bytes": 583516
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/螺旋车道/detail-1086.webp",
+              "format": "webp",
+              "bytes": 705646
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/螺旋车道/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 553358
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/螺旋车道/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 676148
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-街角放映厅",
+      "slug": "街角放映厅",
+      "source": "街角放映厅.png",
+      "sourceHash": "6283906beb15f9a187bd84a1e39af56c236eb235ed2829bf9a713e4cd8118d87",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：街角放映厅",
+      "caption": "街角放映厅",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAQMEAgUA/8QAGQEAAgMBAAAAAAAAAAAAAAAAAwQAAQIF/9oADAMBAAIQAxAAAAEb2bygglVftVinSg9dMZRMndlweLoLzJ//xAAdEAACAwACAwAAAAAAAAAAAAABAgADERIxEyEy/9oACAEBAAEFAiTyfQdMBOsBys+YO27PtSMg70CwOrRq9hXGerbDoKXssS5XmDfGvIVLoqTf/8QAGxEAAgEFAAAAAAAAAAAAAAAAAAIDARESQWH/2gAIAQMBAT8BePFC4w8W1H4UP//EABkRAAMBAQEAAAAAAAAAAAAAAAABAhEQMf/aAAgBAgEBPwFVtcZN76Jjxn//xAAdEAACAgMAAwAAAAAAAAAAAAAAARAhAhExIFFx/9oACAEBAAY/AunWdZ1mzHwSnLfuKjZ8i4dDoVH/xAAfEAACAQUBAAMAAAAAAAAAAAAAAREhMUFRcWEQkfH/2gAIAQEAAT8hZZJ6vZAZFs/QInZsom8sX6fi30jTmpFgiR4WeidGCeJELUQHSTSstiOJJw2BpeV6QaoYsUcnc3v05RtiDlntn//aAAwDAQACAAMAAAAQIV6ADe//xAAZEQADAQEBAAAAAAAAAAAAAAAAARExIVH/2gAIAQMBAT8QVv3RNRukXovCKKlP/8QAGREAAwEBAQAAAAAAAAAAAAAAAAERITFB/9oACAECAQE/EIA5Ck6Jx0PuieR//8QAIhABAAIBAwUAAwAAAAAAAAAAAQARITFBUWFxkbHBgdHx/9oACAEBAAE/ELGld3MVCALhZZ/eTo2buZa7Aa7MyFZwlQeF7iKGpwOt1EwMFIlR9DoYfC9zVUDjSpZYTuPqbB3l9MXFSw07RwVbhuNMYwSDlWfMYFiLrJ8/ubmvF/GCKZC7vWPWslb6/lEq3XK0+ytk005u8//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/街角放映厅/thumb-480.avif",
+              "format": "avif",
+              "bytes": 108698
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/街角放映厅/thumb-768.avif",
+              "format": "avif",
+              "bytes": 235117
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/街角放映厅/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 373255
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/街角放映厅/thumb-480.webp",
+              "format": "webp",
+              "bytes": 171086
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/街角放映厅/thumb-768.webp",
+              "format": "webp",
+              "bytes": 426582
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/街角放映厅/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 712706
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/街角放映厅/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 155899
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/街角放映厅/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 385966
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/街角放映厅/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 680187
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/街角放映厅/detail-960.avif",
+              "format": "avif",
+              "bytes": 320448
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/街角放映厅/detail-1086.avif",
+              "format": "avif",
+              "bytes": 373255
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/街角放映厅/detail-960.webp",
+              "format": "webp",
+              "bytes": 599324
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/街角放映厅/detail-1086.webp",
+              "format": "webp",
+              "bytes": 712706
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/街角放映厅/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 564285
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/街角放映厅/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 680187
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-谷仓筒影",
+      "slug": "谷仓筒影",
+      "source": "谷仓筒影.png",
+      "sourceHash": "68bb32c7eb31c1a6fc7962ce534f6d50212fbce8df8f50a054950f97c6835852",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：谷仓筒影",
+      "caption": "谷仓筒影",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAgMEAQAF/8QAGAEAAwEBAAAAAAAAAAAAAAAAAAECAwT/2gAMAwEAAhADEAAAAVcXbQbl282/nVLNgvRksttQKRN+Wf/EACEQAAIBAwMFAAAAAAAAAAAAAAECEgADESEiQxMxMjNE/9oACAEBAAEFAmYyEjQOsGLEYIy5VQtwd8b+XnZo1E9Ue76Lp3nYE83Mbw1YqDURh0Uutta//8QAGREAAwADAAAAAAAAAAAAAAAAAAECEBEh/9oACAEDAQE/AVIp4TnZ/8QAGREAAwADAAAAAAAAAAAAAAAAAAECESEx/9oACAECAQE/AXWtFUWzGWjouH//xAAgEAACAQMEAwAAAAAAAAAAAAAAARECEiEQMVFxUoGR/9oACAEBAAY/AnlmGyLnU+ybmO74W7IhaeyOB61D6KVwOfIb3kfQjOmwsH//xAAhEAEAAgEDBQEBAAAAAAAAAAABABEhMUFRYXGBkaGx8P/aAAgBAQABPyHqSd4npL3jFHoRM8uHS8QlOstDVmIds3nCwzNfxKpN7Q2QAT8iajmg9wK7VbMz8cfgl5OEtQ2P8qHJd0Ze+iJc85YBQslVA256xwuVcwOH1P/aAAwDAQACAAMAAAAQ/O+1OW//xAAYEQEBAQEBAAAAAAAAAAAAAAABABEhMf/aAAgBAwEBPxBF7AYY57LhDl1f/8QAGxEBAAIDAQEAAAAAAAAAAAAAAQARITFRYcH/2gAIAQIBAT8QAwRxsgOtV9mA8l0exgOz/8QAIRABAAMAAQQDAQEAAAAAAAAAAQARIUExUWFxobHBgZH/2gAIAQEAAT8Q+S97z13xwHYVUK7y8/yA1fqCKY9CPwCgL3+PbEYR95/Z5l07b8dFlax3SRo20ivV2MGMvQ1WOV8/VEyNFjlaQmKa0dHVybDxQ/yZCHdET7X8PuAZ7IB6Gt9jHCIySrrE8PiZjaVe4yyqVOdI2CnDEdQCSliWuW7kC7H7FMNJy7+5/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/谷仓筒影/thumb-480.avif",
+              "format": "avif",
+              "bytes": 112556
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/谷仓筒影/thumb-768.avif",
+              "format": "avif",
+              "bytes": 232566
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/谷仓筒影/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 364621
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/谷仓筒影/thumb-480.webp",
+              "format": "webp",
+              "bytes": 173564
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/谷仓筒影/thumb-768.webp",
+              "format": "webp",
+              "bytes": 414548
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/谷仓筒影/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 699180
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/谷仓筒影/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 158828
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/谷仓筒影/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 386842
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/谷仓筒影/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 673589
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/谷仓筒影/detail-960.avif",
+              "format": "avif",
+              "bytes": 310766
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/谷仓筒影/detail-1086.avif",
+              "format": "avif",
+              "bytes": 364621
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/谷仓筒影/detail-960.webp",
+              "format": "webp",
+              "bytes": 587396
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/谷仓筒影/detail-1086.webp",
+              "format": "webp",
+              "bytes": 699180
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/谷仓筒影/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 559425
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/谷仓筒影/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 673589
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-转角阳台",
+      "slug": "转角阳台",
+      "source": "转角阳台.png",
+      "sourceHash": "31ef05856d63a72ea3e09c93e8e6e1f637496a1704b8378277d3ec493aad9cf1",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：转角阳台",
+      "caption": "转角阳台",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAQMEAgD/xAAYAQACAwAAAAAAAAAAAAAAAAABAwACBP/aAAwDAQACEAMQAAABOeBz6pksTplGk2q2mGtbUatSYlgrE//EAB0QAAICAwEBAQAAAAAAAAAAAAECAAMREhMyIiP/2gAIAQEAAQUCLHOxmxlf1G9TdRK3LMfWuZ+axLUyVJj4BRNoqEsynoFRB3USq3dhWueSzikrRVX/xAAdEQABAwUBAAAAAAAAAAAAAAAAAQIRAxIhMUFR/9oACAEDAQE/AcyNbbspM6KvghJ//8QAGREBAAMBAQAAAAAAAAAAAAAAAQACQRAx/9oACAECAQE/AZZXyWciG8ak/8QAHxAAAgIBBAMAAAAAAAAAAAAAAAERITECUWFxEBIi/9oACAEBAAY/AnbMsts2jkfilJEJDIlcmWxJZ6HB66RzsJ9ETmz7zsVoIWgdGDBSP//EAB8QAQACAQUAAwAAAAAAAAAAAAEAESExQVFhoXHR8f/aAAgBAQABPyHu1zP1oalM4YluGznPRAtjir3YpxUNgczJTBqvSDviqwSiaqH9+2LYHW7KDODA7gxaBw+IpOpZQtZdVI6AruPgRu3CsZS3L6Yq/dlSqn//2gAMAwEAAgADAAAAEEiQwqjv/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERITH/2gAIAQMBAT8Q1CIkuhFs2wRifEO3Fw//xAAZEQADAQEBAAAAAAAAAAAAAAAAASERQWH/2gAIAQIBAT8QiWlwPcHQHrgovT//xAAiEAEAAgIBAwUBAAAAAAAAAAABABEhMUFRYYFxobHB8PH/2gAIAQEAAT8QLVs8+s/q4S+WhbXgJd7Swov1xPc/mYiwNq6DrCvWgl+D7j1CdCrY0xBFq6PMU1QL0D0WWCpWYzvuMUUFmi9WE2CozxefHeIREpZmUVf7vFzIsnhdQqmwKyKZcI1ByBez49Zg9fKR7wOjdwmwoEKB7QWtlttzmKlKuVc3vMob+usACK25W5//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/转角阳台/thumb-480.avif",
+              "format": "avif",
+              "bytes": 107705
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/转角阳台/thumb-768.avif",
+              "format": "avif",
+              "bytes": 233049
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/转角阳台/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 376483
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/转角阳台/thumb-480.webp",
+              "format": "webp",
+              "bytes": 164592
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/转角阳台/thumb-768.webp",
+              "format": "webp",
+              "bytes": 401260
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/转角阳台/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 681826
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/转角阳台/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 151503
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/转角阳台/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 379069
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/转角阳台/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 662211
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/转角阳台/detail-960.avif",
+              "format": "avif",
+              "bytes": 314919
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/转角阳台/detail-1086.avif",
+              "format": "avif",
+              "bytes": 376483
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/转角阳台/detail-960.webp",
+              "format": "webp",
+              "bytes": 566226
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/转角阳台/detail-1086.webp",
+              "format": "webp",
+              "bytes": 681826
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/转角阳台/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 543451
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/转角阳台/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 662211
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-铁桥腹地",
+      "slug": "铁桥腹地",
+      "source": "铁桥腹地.png",
+      "sourceHash": "fb51909620735113a1a03d5aca12a94b713c56531be2578fb5a1666a7ff430e3",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：铁桥腹地",
+      "caption": "铁桥腹地",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAwQAAQIF/8QAFgEBAQEAAAAAAAAAAAAAAAAAAwQC/9oADAMBAAIQAxAAAAHSzyOUvQiUAwoWpa8wZmnsjeAp5c7gND//xAAeEAACAQQDAQAAAAAAAAAAAAABAgADERIhEzEyIv/aAAgBAQABBQJbmpUd+XIxWbJPS7h9L3f6Li8G3OnqjQMp2u/aGVaeDIxyNNb8STBZwpP/xAAaEQADAQADAAAAAAAAAAAAAAAAARESAiEx/9oACAEDAQE/AWp4NXtHJVGYaQz/xAAaEQACAwEBAAAAAAAAAAAAAAAAAQIRIRIx/9oACAECAQE/AYvqTsTrJEXTOr9KE80//8QAIhAAAgECBgMBAAAAAAAAAAAAAAExESECQVFhgZEQEiJx/9oACAEBAAY/ApcmJp20JfYrsxFXBXMQzbwv05PZX1LdM5gdCmTNjDncgggXyf/EACAQAQACAgICAwEAAAAAAAAAAAEAESExQVFhcYGRwfD/2gAIAQEAAT8hw7XZ3LD8qyl5YfhyJ5BHMFI7tgy5i+4FpaUzeqyYuDpq6WJRof2olbMGWe6pmO+222GBQAbBucTs+aWFHIPKX1rt3GuwWzTGWsTMuLPUW/1ALe3bGr7bhl8Huf/aAAwDAQACAAMAAAAQ4xcRMm//xAAYEQEBAQEBAAAAAAAAAAAAAAABACExEf/aAAgBAwEBPxByEKua8s85LEvHL//EABkRAAIDAQAAAAAAAAAAAAAAAAABESFRcf/aAAgBAgEBPxBDHA5Ss0OfRZQSaH//xAAhEAEAAgICAgIDAAAAAAAAAAABESEAMUFRYXGB0bHB8P/aAAgBAQABPxANtgJ0Th0sNzghWApJBUWan7yN193vOTRj0LgE0uJ3nXrHcBbinwnWagUjcll+suIqRtJcnRFI7FpMKpk+UOj3rDMGEwOCv1gvlFApvWIa80Ank5MaFzs6LbfLg5BAocZAgRLwv8YbjgkqeQzdkt2RODKAIJXY5+6xJbqrbv3jhOWX9OIIytstuDQA1ouzzn//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/铁桥腹地/thumb-480.avif",
+              "format": "avif",
+              "bytes": 118184
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/铁桥腹地/thumb-768.avif",
+              "format": "avif",
+              "bytes": 246557
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/铁桥腹地/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 393673
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/铁桥腹地/thumb-480.webp",
+              "format": "webp",
+              "bytes": 172512
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/铁桥腹地/thumb-768.webp",
+              "format": "webp",
+              "bytes": 417336
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/铁桥腹地/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 716596
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/铁桥腹地/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 159283
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/铁桥腹地/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 392167
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/铁桥腹地/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 690932
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/铁桥腹地/detail-960.avif",
+              "format": "avif",
+              "bytes": 329726
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/铁桥腹地/detail-1086.avif",
+              "format": "avif",
+              "bytes": 393673
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/铁桥腹地/detail-960.webp",
+              "format": "webp",
+              "bytes": 593652
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/铁桥腹地/detail-1086.webp",
+              "format": "webp",
+              "bytes": 716596
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/铁桥腹地/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 562893
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/铁桥腹地/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 690932
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

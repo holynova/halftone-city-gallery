@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "source": "天台楼梯.png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：天台楼梯",
+      "caption": "天台楼梯"
+    },
+    {
+      "source": "泳池跳台.png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：泳池跳台",
+      "caption": "泳池跳台"
+    },
+    {
+      "source": "海边水塔.png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：海边水塔",
+      "caption": "海边水塔"
+    },
+    {
+      "source": "温室山墙.png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：温室山墙",
+      "caption": "温室山墙"
+    },
+    {
+      "source": "站台雨棚.png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：站台雨棚",
+      "caption": "站台雨棚"
+    },
+    {
+      "source": "螺旋车道.png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：螺旋车道",
+      "caption": "螺旋车道"
+    },
+    {
+      "source": "街角放映厅.png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：街角放映厅",
+      "caption": "街角放映厅"
+    },
+    {
+      "source": "谷仓筒影.png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：谷仓筒影",
+      "caption": "谷仓筒影"
+    },
+    {
+      "source": "转角阳台.png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：转角阳台",
+      "caption": "转角阳台"
+    },
+    {
+      "source": "铁桥腹地.png",
+      "collection": "works",
+      "alt": "网点里的城市系列作品：铁桥腹地",
+      "caption": "铁桥腹地"
+    }
+  ]
+}
