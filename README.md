@@ -2,11 +2,21 @@
 
 以复古套色网点观察建筑、泳池与街道形状。
 
-[简体中文](README.zh-CN.md)
+[简体中文](README.zh-CN.md) · English
 
-![Collection preview](./incoming/%E5%A4%A9%E5%8F%B0%E6%A5%BC%E6%A2%AF.png)
+[Live gallery](https://halftone-city-gallery.xiaosang.cc/) · [Source repository](https://github.com/holynova/halftone-city-gallery)
 
-This repository contains 10 artworks. The site provides responsive image cards, collection filters, batched loading, a keyboard/touch lightbox, and on-demand downloads. Originals stay in `incoming/`; Sharp generates AVIF, WebP, and JPEG thumbnails and detail renditions during the build.
+![网点里的城市 live gallery preview](./assets/readme-preview.png)
+
+## Open on your phone
+
+Scan the QR code to visit the live gallery.
+
+![QR code for 网点里的城市](./assets/qr.png)
+
+## What's inside
+
+This collection contains 10 artworks. Ten city studies of buildings, pools, and street forms in vintage color halftone. The responsive gallery includes filters, batched loading, a keyboard and touch friendly lightbox, and on-demand downloads. Original images are stored in `incoming/`; Sharp generates AVIF, WebP, and JPEG thumbnails and detail renditions during the build.
 
 ## Run locally
 
@@ -16,6 +26,8 @@ pnpm run build
 pnpm run preview
 ```
 
-After updating images, edit `content/images.yml`, then run `pnpm run ingest` and `pnpm run validate`. `public/media/` and `src/data/` are generated. This repository has no automatic hosting or portfolio registration.
+After changing the collection, update `content/images.yml`, then run `pnpm run ingest` and `pnpm run validate`. `public/media/` and `src/data/` are generated build inputs and outputs; do not edit them by hand.
 
-The gallery code is adapted from the [MIT-licensed Image Gallery Template](https://github.com/holynova/image-gallery-template); that license applies only to the reused code. Artwork is not licensed for reuse. Please get permission from the rights holder before redistribution.
+## License
+
+The gallery code is adapted from the [MIT-licensed Image Gallery Template](https://github.com/holynova/image-gallery-template); that license applies only to the reused code. The artwork is not licensed for reuse. Please obtain permission from the rights holder before copying or redistributing it.
